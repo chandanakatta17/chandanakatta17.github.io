@@ -92,3 +92,18 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; margin-top: 30
   .card { padding: 22px; }
   nav a { margin-left: 14px; }
 }
+
+/* experience + skills */
+.xp { list-style: none; padding: 0; margin: 0; }
+.xp li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.xp li:first-child { padding-top: 0; }
+.xp li:last-child { border-bottom: 0; padding-bottom: 0; }
+.xpw { color: var(--muted, #666); font-size: .9rem; margin-top: 2px; }
+.xpd { white-space: nowrap; color: var(--muted, #666); font-size: .9rem; }
+.xpc { margin: 16px 0 0; }
+.skillgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.skill { padding: 20px; }
+.skill h3 { font-size: 1.05rem; color: var(--accent); }
+.skill.warm h3 { color: var(--warm); }
+.skill p { margin: 0; }
+@media (max-width: 760px) { .skillgrid { grid-template-columns: 1fr; } .xp li { flex-direction: column; gap: 4px; } }
